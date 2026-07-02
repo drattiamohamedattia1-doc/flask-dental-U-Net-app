@@ -1,0 +1,18 @@
+# البيئة الافتراضية
+venv/
+.venv/
+env/
+
+# ملفات بيثون المؤقتة
+__pycache__/
+*.pyc
+
+# الصور المرفوعة والمجربة مؤقتاً (اختياري لو مش عايز ترفع تجاربك)
+static/uploads/*
+static/predictions/*
+!static/uploads/.gitkeep
+!static/predictions/.gitkeep
+
+# ملف الأوزان (إذا كان حجمه أكبر من 100 ميجابايت، جيت هاب سيرفضه)
+# يفضل عدم رفعه ووضعه في الـ Releases لاحقاً
+*.pth
